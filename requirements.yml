@@ -1,0 +1,7 @@
+- framework_code: ISO-27001
+  code: A.5.1
+  description: Define security policy
+
+- framework_code: ISO-27001
+  code: A.6.1
+  description: Internal organization

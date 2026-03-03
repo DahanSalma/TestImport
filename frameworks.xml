@@ -1,0 +1,14 @@
+<frameworks>
+    <framework>
+        <name>ISO 27001</name>
+        <code>ISO27001</code>
+        <description>Norme internationale pour la gestion de la sécurité de l'information</description>
+        <url>https://www.iso.org/iso-27001-information-security.html</url>
+    </framework>
+    <framework>
+        <name>NIST CSF</name>
+        <code>NIST</code>
+        <description>Cybersecurity Framework du NIST</description>
+        <url>https://www.nist.gov/cyberframework</url>
+    </framework>
+</frameworks>

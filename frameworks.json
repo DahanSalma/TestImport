@@ -1,0 +1,14 @@
+[
+  {
+    "name": "ISO 27001",
+    "code": "ISO-27001",
+    "description": "Information Security Standard",
+    "url": "https://www.iso.org/isoiec-27001"
+  },
+  {
+    "name": "ISO 22301",
+    "code": "ISO-22301",
+    "description": "Business Continuity Standard",
+    "url": "https://www.iso.org/iso-22301"
+  }
+]

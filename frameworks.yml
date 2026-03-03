@@ -1,0 +1,19 @@
+library:
+  name: ISO Standards
+  description: ISO frameworks
+  source: ISO
+
+version:
+  number: "2024"
+  status: active
+
+frameworks:
+  - name: ISO 27001
+    code: ISO-27001
+    description: Information Security Standard
+    url: https://www.iso.org/isoiec-27001
+    requirements:
+      - code: A.5.1
+        description: Define security policy
+      - code: A.6.1
+        description: Internal organization
